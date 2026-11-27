@@ -133,7 +133,7 @@ public class LoginUtil  {
 			if (authorizationInfo != null) {
 				errorReporter.report("Erroreous LajiAuth login " + objectMapper.writeValueAsString(authorizationInfo), e);
 			} else {
-				errorReporter.report("Unsuccesful LajiAuth login for token", e);
+				errorReporter.report("Unsuccesful LajiAuth login", e);
 			}
 			AuthenticationResult authenticationResult = new AuthenticationResult(false);
 			authenticationResult.setErrorMessage(e.getMessage());
